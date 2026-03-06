@@ -37,7 +37,7 @@ public class MyMessageRepository implements MessageRepository {
     public boolean sendMessage(UUID userID, String message) {
         UserModel userModel = userRepository.getUserByID(userID);
         if(userModel == null) return false;
-        MessageModel messageModel = new MessageModel(UUID.randomUUID(), userModel, message);
+        MessageModel messageModel = new MessageModel(UUID.randomUUID(), userModel, message, false);
         messages.add(messageModel);
         return true;
     }

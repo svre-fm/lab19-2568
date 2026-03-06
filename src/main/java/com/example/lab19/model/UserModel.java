@@ -10,6 +10,7 @@ import java.util.UUID;
 @Getter
 @Setter
 public class UserModel {
-    UUID userID;
-    String username;
+    private UUID userID;
+    private String username;
+    private boolean online;
 }
